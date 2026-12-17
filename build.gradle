@@ -1,0 +1,37 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group = 'de.kannstdurechnen'
+version = '0.1.0'
+
+repositories {
+    mavenCentral()
+}
+
+// Compile for Java 21. Any JDK from 21 upwards can build and run the game.
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+javafx {
+    version = '21.0.5'
+    modules = ['javafx.controls']
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.11.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+// Start the game with:  ./gradlew run
+application {
+    mainClass = 'de.kannstdurechnen.App'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
