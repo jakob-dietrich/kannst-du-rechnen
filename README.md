@@ -5,7 +5,7 @@ A mental-math game written in Java with JavaFX. The game shows a calculation, yo
 ## Team
 
 <!-- Each person replaces their own line in a pull request (see issue #1). -->
-- @jakob-dietrich: clear
+- @jakob-dietrich: jakob war hier
 - @lm-sadral: clear
 - @bunchofmos: clear
 
