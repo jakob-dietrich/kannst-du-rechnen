@@ -5,8 +5,8 @@ A mental-math game written in Java with JavaFX. The game shows a calculation, yo
 ## Team
 
 <!-- Each person replaces their own line in a pull request (see issue #1). -->
-- @jakob-dietrich: jakob, mache gerade test
-- @lm-sadral: _name, what I work on_
+- @jakob-dietrich: _name, what I work on_
+- @lm-sadral: Ich hasse Jakob
 - @bunchofmos: _name, what I work on_
 
 ## Run the game
